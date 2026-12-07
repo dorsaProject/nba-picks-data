@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-07T22:48:48+00:00",
+  "git_commit": "020a523",
+  "settled_seasons": [
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26"
+  ],
+  "upcoming_seasons": [
+    "2026-27"
+  ],
+  "n_picks": 150,
+  "n_skipped_rows": 0,
+  "shrink_k": 0.5,
+  "mc_source_id": "monte_carlo",
+  "source_detail_included": false,
+  "disclaimer": "Research tool, not betting advice. Probabilities come from a model that was not well calibrated in backtests: it beat the market in 2024-25 and lost to it in 2025-26."
+}
