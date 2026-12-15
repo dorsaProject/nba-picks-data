@@ -1,0 +1,285 @@
+{
+  "coin_flip_brier": 0.25,
+  "shrink_k": 0.5,
+  "by_season": {
+    "2022-23": {
+      "n": 30,
+      "hit_rate": 0.5667,
+      "brier_raw": 0.2484,
+      "brier_shrunk": 0.2492,
+      "mean_confidence_raw": 0.5037,
+      "mae_projection": 6.23,
+      "mae_line": 6.27
+    },
+    "2023-24": {
+      "n": 30,
+      "hit_rate": 0.4333,
+      "brier_raw": 0.2509,
+      "brier_shrunk": 0.2503,
+      "mean_confidence_raw": 0.5205,
+      "mae_projection": 6.58,
+      "mae_line": 6.57
+    },
+    "2024-25": {
+      "n": 30,
+      "hit_rate": 0.5667,
+      "brier_raw": 0.2378,
+      "brier_shrunk": 0.2432,
+      "mean_confidence_raw": 0.5493,
+      "mae_projection": 8.06,
+      "mae_line": 8.37
+    },
+    "2025-26": {
+      "n": 30,
+      "hit_rate": 0.5667,
+      "brier_raw": 0.2498,
+      "brier_shrunk": 0.2496,
+      "mean_confidence_raw": 0.5292,
+      "mae_projection": 7.37,
+      "mae_line": 7.37
+    }
+  },
+  "pooled": {
+    "n": 120,
+    "hit_rate": 0.5333,
+    "brier_raw": 0.2467,
+    "brier_shrunk": 0.2481,
+    "mean_confidence_raw": 0.5257,
+    "mae_projection": 7.06,
+    "mae_line": 7.14
+  },
+  "calibration": {
+    "pooled": [
+      {
+        "bucket": "50-60%",
+        "n": 120,
+        "hit_rate": 0.5333,
+        "mean_confidence": 0.5257
+      },
+      {
+        "bucket": "60-70%",
+        "n": 0,
+        "hit_rate": null,
+        "mean_confidence": null
+      },
+      {
+        "bucket": "70-80%",
+        "n": 0,
+        "hit_rate": null,
+        "mean_confidence": null
+      },
+      {
+        "bucket": "80-100%",
+        "n": 0,
+        "hit_rate": null,
+        "mean_confidence": null
+      }
+    ],
+    "2022-23": [
+      {
+        "bucket": "50-60%",
+        "n": 30,
+        "hit_rate": 0.5667,
+        "mean_confidence": 0.5037
+      },
+      {
+        "bucket": "60-70%",
+        "n": 0,
+        "hit_rate": null,
+        "mean_confidence": null
+      },
+      {
+        "bucket": "70-80%",
+        "n": 0,
+        "hit_rate": null,
+        "mean_confidence": null
+      },
+      {
+        "bucket": "80-100%",
+        "n": 0,
+        "hit_rate": null,
+        "mean_confidence": null
+      }
+    ],
+    "2023-24": [
+      {
+        "bucket": "50-60%",
+        "n": 30,
+        "hit_rate": 0.4333,
+        "mean_confidence": 0.5205
+      },
+      {
+        "bucket": "60-70%",
+        "n": 0,
+        "hit_rate": null,
+        "mean_confidence": null
+      },
+      {
+        "bucket": "70-80%",
+        "n": 0,
+        "hit_rate": null,
+        "mean_confidence": null
+      },
+      {
+        "bucket": "80-100%",
+        "n": 0,
+        "hit_rate": null,
+        "mean_confidence": null
+      }
+    ],
+    "2024-25": [
+      {
+        "bucket": "50-60%",
+        "n": 30,
+        "hit_rate": 0.5667,
+        "mean_confidence": 0.5493
+      },
+      {
+        "bucket": "60-70%",
+        "n": 0,
+        "hit_rate": null,
+        "mean_confidence": null
+      },
+      {
+        "bucket": "70-80%",
+        "n": 0,
+        "hit_rate": null,
+        "mean_confidence": null
+      },
+      {
+        "bucket": "80-100%",
+        "n": 0,
+        "hit_rate": null,
+        "mean_confidence": null
+      }
+    ],
+    "2025-26": [
+      {
+        "bucket": "50-60%",
+        "n": 30,
+        "hit_rate": 0.5667,
+        "mean_confidence": 0.5292
+      },
+      {
+        "bucket": "60-70%",
+        "n": 0,
+        "hit_rate": null,
+        "mean_confidence": null
+      },
+      {
+        "bucket": "70-80%",
+        "n": 0,
+        "hit_rate": null,
+        "mean_confidence": null
+      },
+      {
+        "bucket": "80-100%",
+        "n": 0,
+        "hit_rate": null,
+        "mean_confidence": null
+      }
+    ]
+  },
+  "by_label": [
+    {
+      "season": "2022-23",
+      "label": "Low",
+      "n": 30,
+      "hit_rate": 0.5667
+    },
+    {
+      "season": "2023-24",
+      "label": "Low",
+      "n": 29,
+      "hit_rate": 0.4138
+    },
+    {
+      "season": "2023-24",
+      "label": "Medium",
+      "n": 1,
+      "hit_rate": 1.0
+    },
+    {
+      "season": "2024-25",
+      "label": "Low",
+      "n": 18,
+      "hit_rate": 0.4444
+    },
+    {
+      "season": "2024-25",
+      "label": "Medium",
+      "n": 12,
+      "hit_rate": 0.75
+    },
+    {
+      "season": "2025-26",
+      "label": "Low",
+      "n": 28,
+      "hit_rate": 0.5714
+    },
+    {
+      "season": "2025-26",
+      "label": "Medium",
+      "n": 2,
+      "hit_rate": 0.5
+    }
+  ],
+  "aggregator_reported": [
+    {
+      "season": "2022-23",
+      "observations": 30,
+      "brier_score": 0.24842169023460234,
+      "directional_accuracy": 0.5666666666666667,
+      "calibrated_brier_score": 0.24842169023460234,
+      "calibrated_accuracy": 0.5666666666666667,
+      "edge_slope": 0.04450736126840317,
+      "weighted_brier_score": 0.22904444065596874,
+      "weighted_accuracy": 0.5666666666666667,
+      "unweighted_brier_score": 0.22902156141523639,
+      "unweighted_accuracy": 0.6,
+      "market_brier_score": 0.25
+    },
+    {
+      "season": "2023-24",
+      "observations": 30,
+      "brier_score": 0.2509268385682972,
+      "directional_accuracy": 0.43333333333333335,
+      "calibrated_brier_score": 0.2509268385682972,
+      "calibrated_accuracy": 0.43333333333333335,
+      "edge_slope": 0.23200386124629593,
+      "weighted_brier_score": 0.28329589771181146,
+      "weighted_accuracy": 0.4,
+      "unweighted_brier_score": 0.2587834624509921,
+      "unweighted_accuracy": 0.4666666666666667,
+      "market_brier_score": 0.25
+    },
+    {
+      "season": "2024-25",
+      "observations": 30,
+      "brier_score": 0.23780364970639595,
+      "directional_accuracy": 0.5666666666666667,
+      "calibrated_brier_score": 0.23780364970639595,
+      "calibrated_accuracy": 0.5666666666666667,
+      "edge_slope": 0.1525167121305961,
+      "weighted_brier_score": 0.2250619194540699,
+      "weighted_accuracy": 0.6333333333333333,
+      "unweighted_brier_score": 0.2153024979715989,
+      "unweighted_accuracy": 0.7333333333333333,
+      "market_brier_score": 0.25
+    },
+    {
+      "season": "2025-26",
+      "observations": 30,
+      "brier_score": 0.2498386611553462,
+      "directional_accuracy": 0.5666666666666667,
+      "calibrated_brier_score": 0.2498386611553462,
+      "calibrated_accuracy": 0.5666666666666667,
+      "edge_slope": 0.3098975011261769,
+      "weighted_brier_score": 0.2535125784726103,
+      "weighted_accuracy": 0.6333333333333333,
+      "unweighted_brier_score": 0.25833756460966395,
+      "unweighted_accuracy": 0.6,
+      "market_brier_score": 0.25
+    }
+  ]
+}

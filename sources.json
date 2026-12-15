@@ -1,0 +1,268 @@
+[
+  {
+    "source_id": "espn",
+    "display_name": "ESPN",
+    "homepage_url": "https://www.espn.com/nba/",
+    "active": true,
+    "is_model": false,
+    "has_data": true,
+    "coverage": {
+      "2022-23": {
+        "numeric": 30,
+        "side": 0
+      },
+      "2023-24": {
+        "numeric": 30,
+        "side": 0
+      },
+      "2024-25": {
+        "numeric": 30,
+        "side": 0
+      },
+      "2025-26": {
+        "numeric": 30,
+        "side": 0
+      }
+    }
+  },
+  {
+    "source_id": "the_athletic",
+    "display_name": "The Athletic",
+    "homepage_url": "https://www.nytimes.com/athletic/nba/",
+    "active": true,
+    "is_model": false,
+    "has_data": false,
+    "coverage": {}
+  },
+  {
+    "source_id": "cbs_sports",
+    "display_name": "CBS Sports",
+    "homepage_url": "https://www.cbssports.com/nba/",
+    "active": true,
+    "is_model": false,
+    "has_data": false,
+    "coverage": {}
+  },
+  {
+    "source_id": "sports_illustrated",
+    "display_name": "Sports Illustrated",
+    "homepage_url": "https://www.si.com/nba",
+    "active": true,
+    "is_model": false,
+    "has_data": false,
+    "coverage": {}
+  },
+  {
+    "source_id": "yahoo_sports",
+    "display_name": "Yahoo Sports",
+    "homepage_url": "https://sports.yahoo.com/nba/",
+    "active": true,
+    "is_model": false,
+    "has_data": true,
+    "coverage": {
+      "2026-27": {
+        "numeric": 0,
+        "side": 10
+      }
+    }
+  },
+  {
+    "source_id": "the_ringer",
+    "display_name": "The Ringer",
+    "homepage_url": "https://www.theringer.com/nba",
+    "active": true,
+    "is_model": false,
+    "has_data": false,
+    "coverage": {}
+  },
+  {
+    "source_id": "bill_simmons",
+    "display_name": "Bill Simmons",
+    "homepage_url": "https://www.theringer.com/",
+    "active": true,
+    "is_model": false,
+    "has_data": true,
+    "coverage": {
+      "2023-24": {
+        "numeric": 0,
+        "side": 30
+      },
+      "2024-25": {
+        "numeric": 0,
+        "side": 30
+      },
+      "2025-26": {
+        "numeric": 0,
+        "side": 9
+      },
+      "2026-27": {
+        "numeric": 0,
+        "side": 30
+      }
+    }
+  },
+  {
+    "source_id": "dunks_and_threes",
+    "display_name": "Dunks and Threes",
+    "homepage_url": "https://dunksandthrees.com/",
+    "active": true,
+    "is_model": false,
+    "has_data": false,
+    "coverage": {}
+  },
+  {
+    "source_id": "bleacher_report",
+    "display_name": "Bleacher Report",
+    "homepage_url": "https://bleacherreport.com/nba",
+    "active": true,
+    "is_model": false,
+    "has_data": true,
+    "coverage": {
+      "2021-22": {
+        "numeric": 30,
+        "side": 0
+      },
+      "2022-23": {
+        "numeric": 30,
+        "side": 0
+      },
+      "2023-24": {
+        "numeric": 30,
+        "side": 0
+      },
+      "2024-25": {
+        "numeric": 30,
+        "side": 0
+      },
+      "2025-26": {
+        "numeric": 30,
+        "side": 0
+      },
+      "2026-27": {
+        "numeric": 30,
+        "side": 0
+      }
+    }
+  },
+  {
+    "source_id": "independent_example",
+    "display_name": "Independent forecaster",
+    "homepage_url": null,
+    "active": false,
+    "is_model": false,
+    "has_data": false,
+    "coverage": {}
+  },
+  {
+    "source_id": "monte_carlo",
+    "display_name": "Monte Carlo season simulation",
+    "homepage_url": "https://github.com/dorsaProject/nba_project",
+    "active": true,
+    "is_model": true,
+    "has_data": true,
+    "coverage": {
+      "2024-25": {
+        "numeric": 30,
+        "side": 0
+      },
+      "2025-26": {
+        "numeric": 30,
+        "side": 0
+      },
+      "2026-27": {
+        "numeric": 30,
+        "side": 0
+      }
+    }
+  },
+  {
+    "source_id": "espn_forecast",
+    "display_name": "ESPN Summer Forecast (expert panel)",
+    "homepage_url": "https://www.espn.com/nba/",
+    "active": true,
+    "is_model": false,
+    "has_data": true,
+    "coverage": {
+      "2021-22": {
+        "numeric": 30,
+        "side": 0
+      },
+      "2022-23": {
+        "numeric": 30,
+        "side": 0
+      },
+      "2023-24": {
+        "numeric": 30,
+        "side": 0
+      },
+      "2024-25": {
+        "numeric": 30,
+        "side": 0
+      },
+      "2025-26": {
+        "numeric": 30,
+        "side": 0
+      },
+      "2026-27": {
+        "numeric": 30,
+        "side": 0
+      }
+    }
+  },
+  {
+    "source_id": "zach_lowe",
+    "display_name": "Zach Lowe",
+    "homepage_url": "https://www.theringer.com/podcasts/the-zach-lowe-show",
+    "active": true,
+    "is_model": false,
+    "has_data": true,
+    "coverage": {
+      "2026-27": {
+        "numeric": 0,
+        "side": 30
+      }
+    }
+  },
+  {
+    "source_id": "usa_today",
+    "display_name": "USA TODAY Sports",
+    "homepage_url": "https://www.usatoday.com/sports/nba/",
+    "active": true,
+    "is_model": false,
+    "has_data": true,
+    "coverage": {
+      "2026-27": {
+        "numeric": 30,
+        "side": 0
+      }
+    }
+  },
+  {
+    "source_id": "opta_analyst",
+    "display_name": "Opta Analyst",
+    "homepage_url": "https://theanalyst.com/",
+    "active": true,
+    "is_model": false,
+    "has_data": true,
+    "coverage": {
+      "2026-27": {
+        "numeric": 30,
+        "side": 0
+      }
+    }
+  },
+  {
+    "source_id": "bleacher_report_ou",
+    "display_name": "Bleacher Report over/unders",
+    "homepage_url": "https://bleacherreport.com/nba",
+    "active": true,
+    "is_model": false,
+    "has_data": true,
+    "coverage": {
+      "2026-27": {
+        "numeric": 0,
+        "side": 30
+      }
+    }
+  }
+]
